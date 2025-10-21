@@ -101,9 +101,11 @@ html, body {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    margin-top:30vh;
     align-items: center;
-    width: 100%;
+    margin-top:20vh;
+    position: relative;
+    align-items: center;
+    
     box-sizing: border-box;
   
 }
@@ -115,8 +117,9 @@ html, body {
 }
 
 .filters-section{
-    display: flex;
-    width: 50vw;
+  justify-content: center;
+  display: flex;
+   
     height: 55px;
     border-radius: 10px;
     font-size:15px;
@@ -159,6 +162,7 @@ html, body {
 }
 .search-section{
     padding-left: 10px;
+    padding-right: 10px;
     display: flex;
     font-size: 15px;
     align-items: center;
@@ -952,21 +956,18 @@ html, body {
     margin-left: 10px;
     font-weight: normal;
     text-align: center;
+    
+
   }
   .search-section{
-    color:#ffffff;
-      background-color: #786d6d;
-      width:75%;
-      padding-left: 10px;
-      display: flex;
-      align-items: center;
-      border:0px;
-      height: 40px;
-      justify-content: center;
-      margin-left: 33px;
-      margin-top: 10px;
-      border-radius: 15px;
-      text-align: center;
+    display: flex;
+    justify-content: center;
+    max-width: 95%;
+    padding-right: 20px;
+    gap:10px;
+
+    
+
   }
   .icon{
     background-color:#a69a9a;
@@ -1113,7 +1114,7 @@ html, body {
   }
   .filters-section{
     flex-direction: column;
-    width: 90%;
+    width: 80%;
     border-radius: 20px;
     margin-bottom: 15px;
     height: auto;
@@ -1160,24 +1161,19 @@ html, body {
       width: 150px;
   }
   .sea{
-    margin-left: 10px;
+    margin-left: 5px;
     font-weight: normal;
     text-align: center;
+   
   }
   .search-section{
-    color:#ffffff;
-      background-color: #786d6d;
-      width:75%;
-      padding-left: 10px;
-      display: flex;
-      align-items: center;
-      border:0px;
-      height: 40px;
-      justify-content: center;
-      margin-left: 33px;
-      margin-top: 10px;
-      border-radius: 15px;
-      text-align: center;
+    display: flex;
+    justify-content: center;
+    max-width: 90%;
+    padding-right: 20px;
+    gap: 10px;
+    
+
   }
   .icon{
     background-color:#a69a9a;
@@ -1472,6 +1468,10 @@ flex-direction: column;
     font-size: 18px;
     
   }
+   .search-section{
+    max-width: 91%;
+    
+  }
 
   .Hero-section {
     margin-top: 12vh;
@@ -1542,6 +1542,10 @@ flex-direction: column;
 @media screen and (max-width: 360px) {
   .hero-heading {
     font-size: 24px;
+  }
+  .search-section{
+    max-width: 86%;
+
   }
 
   .input, .selectdropdown {
