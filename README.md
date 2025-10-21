@@ -1,19 +1,18 @@
 # DevJobs - Job Search Platform
 
-A modern, responsive job search platform built with HTML and CSS. Features a clean, intuitive interface with smooth animations and a dark theme.
+A modern, responsive job search platform built with HTML and CSS. Features a clean, intuitive interface with smooth animations.
 
 ## Features
 
-- 🌗 Modern dark theme design
-- 📱 Fully responsive across all devices
-- 🎯 Advanced job filtering system
-- ✨ Smooth animations and transitions
-- 🎨 Consistent design language
-- ♿ Accessibility compliant
-- 🔍 Smart search functionality
-- 💼 Detailed job cards
-- 📊 Job statistics display
-- 📝 Contact form
+- Fully responsive across all devices
+- Advanced job filtering system
+- Smooth animations and transitions
+- Consistent design language
+- Accessibility compliant
+- Smart search functionality
+- Detailed job cards
+- Job statistics display
+- Contact form
 
 ## Technologies Used
 
@@ -104,15 +103,6 @@ DevJobs/
 
 ## Future Enhancements
 
-- [ ] Add JavaScript functionality
-- [ ] Implement backend integration
-- [ ] Add user authentication
-- [ ] Include job application system
-- [ ] Add company profiles
-- [ ] Implement job alerts
-- [ ] Add resume upload
-- [ ] Include search filters
-
 ## Contributing
 
 1. Fork the repository
@@ -131,4 +121,4 @@ For any queries or suggestions, please reach out through the contact form on the
 
 ---
 
-Made with ❤️ by [Your Name]
+Made with ❤️ by Telugu Naveen 
