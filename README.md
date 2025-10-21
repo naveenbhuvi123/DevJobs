@@ -1,6 +1,6 @@
 # DevJobs - Job Search Platform
 
-A modern, responsive job search platform built with HTML and CSS. Features a clean, intuitive interface with smooth animations and a dark theme.
+A modern, responsive job search platform built with HTML and CSS. Features a clean, intuitive interface with smooth animations.
 
 ## Features
 
